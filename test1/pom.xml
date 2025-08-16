@@ -33,7 +33,7 @@
 					<!-- Optional: Specify TestNG suite XML files for execution -->
 					<suiteXmlFiles>
 						<suiteXmlFile>
-							C:\Users\Dell\eclipse-workspace\test1\testng.xml</suiteXmlFile>
+							D:\Users\Dell\eclipse-workspace\test1\testng.xml</suiteXmlFile>
 					</suiteXmlFiles>
 				</configuration>
 			</plugin>
